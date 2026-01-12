@@ -1,0 +1,35 @@
+# API clients (ONLINE mode)
+anthropic>=0.18.0
+google-generativeai>=0.4.0
+requests>=2.31.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# Image handling
+Pillow>=10.0.0
+mss>=9.0.0
+
+# Voice handling
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+pyaudio>=0.2.14
+vosk>=0.3.45
+edge-tts>=6.1.0
+pygame>=2.5.0
+
+# GUI enhancements
+tkinter-tooltip>=2.1.0
+
+# LaTeX rendering (local/offline)
+matplotlib>=3.7.0
+
+# ===========================================
+# OFFLINE/LOCAL SETUP (No internet required!)
+# ===========================================
+# 1. Install Ollama: https://ollama.ai
+# 2. Run: ollama pull llava (for vision)
+# 3. Run: ollama serve
+# 4. Download Vosk model for offline voice:
+#    https://alphacephei.com/vosk/models
+#    Extract to: models/vosk-model-small-en-us-0.15
